@@ -15,7 +15,7 @@ class FactDatabase {
     // The other methods are left out of this practice repository.
 
     int countFacts() throws SQLException {
-        String sql = "SELECT COUNT(*) FROM fact";
+        String sql = "SELECT COUNT(*) FROM facts";
         try (Connection conn = DriverManager.getConnection(dbUrl);
              PreparedStatement pstmt = conn.prepareStatement(sql);
              ResultSet rs = pstmt.executeQuery()) {
